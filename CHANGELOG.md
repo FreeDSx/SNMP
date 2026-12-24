@@ -1,6 +1,10 @@
 CHANGELOG
 =========
 
+0.5.4 (2026-12-23)
+------------------
+* Bump the ASN1 library to address various decoding issues.
+
 0.5.3 (2026-05-24)
 ------------------
 * Support up to PHP 8.5.
